@@ -383,7 +383,7 @@ Configuration keys, described in the
 [draw.io configuration documentation](https://www.drawio.com/doc/faq/configure-diagram-editor):
 
 <!-- keys:begin -->
-- **A**: `aboutDialog`, `adaptiveGrid`, `aiActions`, `aiConfigs`, `aiGlobals`, `aiModels`, `appendCustomLibraries`, `authDialog`, `autoCropViewer`, `automaticDefaultStyle`, `automaticDefaultStyleColors`, `autosaveDelay`
+- **A**: `aboutDialog`, `adaptiveGrid`, `aiActions`, `aiConfigs`, `aiGlobals`, `aiModels`, `animationDialog`, `appendCustomLibraries`, `authDialog`, `autoCropViewer`, `automaticDefaultStyle`, `automaticDefaultStyleColors`, `autosaveDelay`
 - **B**: `backgroundDialog`, `browserTranslate`
 - **C**: `canvasAccent`, `claude`, `claudeApiKey`, `colorDialog`, `colorNames`, `compact`, `compressStyles`, `compressXml`, `configDialog`, `connectionPointsDialog`, `copyOnConnect`, `cropDialog`, `css`, `csvDialog`, `customColorSchemes`, `customCss`, `customFonts`, `customPresetColors`, `customTemplates`
 - **D**: `darkColor`, `darkColorVar`, `dataSourcesDialog`, `debug`, `defaultAdaptiveColors`, `defaultColors`, `defaultColorSchemes`, `defaultConnectable`, `defaultConnectionArrowsEnabled`, `defaultCustomLibraries`, `defaultDarkGridColor`, `defaultDarkPageBackgroundColor`, `defaultEdgeLength`, `defaultEdgeStyle`, `defaultFileType`, `defaultFoldingEnabled`, `defaultFonts`, `defaultGridColor`, `defaultGridEnabled`, `defaultGridSize`, `defaultLanguages`, `defaultLibraries`, `defaultPageBackgroundColor`, `defaultPageVisible`, `defaultTextStyle`, `defaultTransparentGroups`, `defaultVertexStyle`, `desktopAutoSync`, `disableVersioning`, `draftDialog`
@@ -394,13 +394,13 @@ Configuration keys, described in the
 - **I**: `imageDialog`, `includeDiagram`, `inlineExtIcons`, `inplaceEdits`, `insertAnimations`, `interactiveRubberband`, `intersectionSelect`
 - **K**: `keyboardShortcuts`
 - **L**: `languageDialog`, `layersPanel`, `layoutDialogs`, `layoutSettingsDialog`, `libraries`, `librariesButton`, `libraryDialog`, `lightColor`, `lightColorVar`, `linkDialog`, `lockdown`
-- **M**: `markupDialog`, `mathOutputSize`, `maxImageBytes`, `maxImageSize`, `mermaid`, `mermaidDialog`, `moreShapesDialog`, `multiSelectionHandles`
+- **M**: `markupDialog`, `mathOutputSize`, `maxImageBytes`, `maxImageSize`, `mermaid`, `mermaidDialog`, `messageDialogs`, `moreShapesDialog`, `multiSelectionHandles`
 - **N**: `namedThemes`, `newDialog`, `noAutoFocus`, `noResizers`
-- **O**: `oneDriveInlinePicker`, `optimizeHtmlLabels`, `outlineDialog`, `override`
+- **O**: `oneDriveInlinePicker`, `openDialog`, `optimizeHtmlLabels`, `outlineDialog`, `override`
 - **P**: `pageFormat`, `pageOverview`, `pageSetupDialog`, `panelResize`, `passiveScroll`, `passThroughKeys`, `pasteAtMousePointer`, `penDrawing`, `plantUmlDialog`, `pluginsDialog`, `polygonDialog`, `preserveViewState`, `presetColors`, `printPreview`, `propertiesDialog`, `publishLinkDialog`
 - **R**: `removeImageMetadata`, `renameDialog`, `replaceSvgDataUris`, `resources`, `restoreVisibleWindows`, `restrictExport`, `revisionDialog`, `rulerDarkFontColor`, `rulerFontColor`, `rulerFontSize`
-- **S**: `saveDialog`, `selectParentLayer`, `settingsDialog`, `shadowBlur`, `shadowColor`, `shadowOffsetX`, `shadowOffsetY`, `shadowOpacity`, `shapePicker`, `shapePickerSearch`, `shareCursorPosition`, `shiftArrowSelect`, `shortcutsDialog`, `shortMenus`, `showConnectHandle`, `showLinkIcons`, `showNoteIcons`, `showRemoteCursors`, `showSplashOnStart`, `showTooltipIcons`, `sidebarTitles`, `sidebarTitleSize`, `sidebarWidth`, `simpleLabels`, `simpleViewer`, `smallHelpers`, `springMove`, `sqlDialog`, `startScreen`, `stopEditingOnEnter`, `styleRulesDialog`, `styles`, `suppressNewWindows`, `swimlaneSelectionEnabled`, `systemColors`
-- **T**: `tagsPanel`, `templateFile`, `textOutlinePanel`, `textOutlineWindow`, `thumbHeight`, `thumbWidth`, `tooltipFontSize`, `tooltipMaxWidth`, `touchSupport`, `translateDiagrams`
+- **S**: `saveDialog`, `selectParentLayer`, `settingsDialog`, `shadowBlur`, `shadowColor`, `shadowOffsetX`, `shadowOffsetY`, `shadowOpacity`, `shapePicker`, `shapePickerSearch`, `shareCursorPosition`, `shiftArrowSelect`, `shortcutsDialog`, `shortMenus`, `showCommentIcons`, `showConnectHandle`, `showLinkIcons`, `showNoteIcons`, `showRemoteCursors`, `showSplashOnStart`, `showTooltipIcons`, `sidebarTitles`, `sidebarTitleSize`, `sidebarWidth`, `simpleLabels`, `simpleViewer`, `smallHelpers`, `sourceDialog`, `springMove`, `sqlDialog`, `startScreen`, `stopEditingOnEnter`, `storagePickers`, `styleRulesDialog`, `styles`, `suppressNewWindows`, `swimlaneSelectionEnabled`, `systemColors`
+- **T**: `tagsPanel`, `templateFile`, `textareaDialogs`, `textOutlinePanel`, `textOutlineWindow`, `thumbHeight`, `thumbWidth`, `tooltipFontSize`, `tooltipMaxWidth`, `touchSupport`, `translateDiagrams`
 - **U**: `ui`, `undoToast`, `updateDefaultStyle`, `usedShapes`, `usedShapesMax`, `useInternalClipboard`
 - **V**: `version`, `viewerCanExceedPageWidth`, `viewerTimeout`
 - **Z**: `zoomFactor`, `zoomWheel`
